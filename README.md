@@ -24,6 +24,12 @@ This project models an Indian e-commerce business with customers, products, orde
 
 ---
 
+## Dashboard Preview
+
+![Power BI Dashboard](Dashboard.png)
+
+---
+
 ## Database Schema
 
 4 tables with foreign key relationships:
